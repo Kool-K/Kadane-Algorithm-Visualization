@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kadane's Algorithm Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Kadane's Algorithm</h1>
+            <p>Maximum Subarray Sum Visualization</p>
+        </header>
+
+        <div class="controls">
+            <div class="input-group array-input-group">
+                <label for="array-input">Enter Array (comma-separated):</label>
+                <input type="text" id="array-input" value="-2, 1, -3, 4, -1, 2, 1, -5, 4">
+            </div>
+            
+            <div class="input-group speed-group">
+                <label for="speed-dropdown">Animation Speed:</label>
+                <select id="speed-dropdown">
+                    <option value="0.25">0.25x</option>
+                    <option value="0.5">0.5x</option>
+                    <option value="0.75">0.75x</option>
+                    <option value="1" selected>Normal</option>
+                    <option value="1.25">1.25x</option>
+                    <option value="1.5">1.5x</option>
+                    <option value="1.75">1.75x</option>
+                    <option value="2">2x</option>
+                </select>
+            </div>
+
+            <div class="button-group">
+                <button id="start-btn" class="primary-btn">Start</button>
+                <button id="reset-btn" class="secondary-btn">Reset</button>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <div class="visualization-area">
+                <div id="array-container" class="array-container">
+                    <!-- Array elements will be injected here -->
+                </div>
+                
+                <div class="status-panel">
+                    <div class="status-card current-sum-card">
+                        <div class="status-label">Current Sum</div>
+                        <div id="current-sum-value" class="status-value">0</div>
+                        <div id="current-sum-reset-warning" class="status-warning hidden">Negative sum! Resetting to 0</div>
+                    </div>
+                    <div class="status-card max-sum-card">
+                        <div class="status-label">Maximum Sum</div>
+                        <div id="max-sum-value" class="status-value">-∞</div>
+                        <div id="max-sum-update-msg" class="status-warning hidden"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="code-panel">
+                <pre><code id="code-display">
+let current_sum = 0;
+let max_sum = -Infinity;
+
+for (let i = 0; i < arr.length; i++) {
+<span id="code-line-1">    current_sum += arr[i];</span>
+<span id="code-line-2">    if (current_sum > max_sum) {</span>
+<span id="code-line-3">        max_sum = current_sum;</span>
+<span id="code-line-4">    }</span>
+<span id="code-line-5">    if (current_sum < 0) {</span>
+<span id="code-line-6">        current_sum = 0;</span>
+<span id="code-line-7">    }</span>
+}
+                </code></pre>
+            </div>
+        </div>
+
+        <footer>
+            <p>Built by <a href="https://github.com/Kool-K" target="_blank" rel="noopener noreferrer">Kool-K</a></p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
