@@ -2,8 +2,6 @@
 
 A sleek, interactive, and highly visual web application designed to help you *actually understand* **Kadane's Algorithm** (Maximum Subarray Sum) without tearing your hair out! 
 
-Built with love (and pure Vanilla HTML/CSS/JS) for a [takeUforward](https://takeuforward.org/) inspired aesthetic. ❤️🖤
-
 ## 🧠 What is Kadane's Algorithm?
 
 Ever had an array of numbers and wondered, *"What's the absolute largest sum I can get from a contiguous chunk of these numbers?"* That's the **Maximum Subarray Sum** problem!
@@ -13,7 +11,7 @@ The golden rule? **If your `current_sum` drops below zero, ditch it!** A negativ
 
 ## ✨ Features
 
-- **🎨 Premium Dark Theme**: Styled with a beautiful dark mode and vibrant crimson accents to match the famous TUF (takeUforward) aesthetic.
+- **🎨 Premium Dark Theme**: Styled with a beautiful dark mode and vibrant crimson accents.
 - **🎮 Fully Interactive**: Don't just watch my array—enter your own comma-separated list of numbers and see how the algorithm handles your curveballs.
 - **🐢 YouTube-Style Speed Control 🐇**: Adjust the animation speed in real-time! Use the dropdown to slow it down to `0.25x` if you're learning, or crank it up to `2x` if you're in a hurry. 
 - **👨‍💻 Live Code Highlighting**: A bouncing arrow (`↑`) tracks the array, while the code snippet on the right highlights the exact line of JavaScript currently executing.
@@ -44,4 +42,4 @@ Found a bug? Have a cool idea to make the animation even cuter? Feel free to for
 
 ---
 
-**Built by [Kool-K](https://github.com/Kool-K)** ✌️
+**Built by [Ketaki Kulkarni](https://www.linkedin.com/in/ketakik17/)** 
