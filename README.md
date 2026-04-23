@@ -1,5 +1,7 @@
 # 🚀 Kadane's Algorithm Visualizer
 
+[**🔗 Live Demo**](https://kool-k.github.io/Kadane-Algorithm-Visualization/)
+
 A sleek, interactive, and highly visual web application designed to help you *actually understand* **Kadane's Algorithm** (Maximum Subarray Sum) without tearing your hair out! 
 
 ## 🧠 What is Kadane's Algorithm?
@@ -34,7 +36,7 @@ Since it's built with Vanilla web technologies, running it is as easy as pie:
 3. Double-click on `index.html` to open it in your favorite browser.
 4. Enjoy the magic! ✨
 
-*(It's also fully ready to be hosted on GitHub Pages!)*
+*(Live version hosted on GitHub Pages!)*
 
 ## 🤝 Contributing
 
